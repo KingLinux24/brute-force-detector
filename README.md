@@ -288,6 +288,11 @@ The modular architecture makes it straightforward to add new detection layers:
 
 ---
 
-## License
+## ScreenShoot
 
-MIT
+<img width="1629" height="735" alt="Screenshot 2026-06-19 001519" src="https://github.com/user-attachments/assets/06454fff-1b5f-4fc0-a129-e91f9dc9ede0" />
+<img width="1587" height="734" alt="Screenshot 2026-06-19 001537" src="https://github.com/user-attachments/assets/ee15790a-3a18-41a5-a889-33278311387a" />
+<img width="1399" height="309" alt="Screenshot 2026-06-19 001557" src="https://github.com/user-attachments/assets/7f58bb8e-4c67-45e9-9b3d-49ea359c3b13" />
+
+
+
